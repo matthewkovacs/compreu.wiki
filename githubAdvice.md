@@ -1,6 +1,6 @@
 # Overview
 
-To install git, do the following: http://git-scm.com/ (if you want command line, which are the instructions on this page) or do github for windows.
+To install git, do the following: http://git-scm.com/ (if you want command line, which are the instructions on this page) or do github for windows. Then go through this page: https://help.github.com/articles/set-up-git. 
 
 We are using the "shared repository" model described on [https://help.github.com/articles/using-pull-requests](https://help.github.com/articles/using-pull-requests). 
 
