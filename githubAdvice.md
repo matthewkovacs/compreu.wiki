@@ -1,4 +1,7 @@
 # Overview
+
+To install git, do the following: http://git-scm.com/ (if you want command line, which are the instructions on this page) or do github for windows.
+
 We are using the "shared repository" model described on [https://help.github.com/articles/using-pull-requests](https://help.github.com/articles/using-pull-requests). 
 
 The main branch of the code is called the master branch, and we want to make sure the master branch always contains working and debugged code.
