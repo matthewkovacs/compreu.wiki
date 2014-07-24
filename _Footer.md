@@ -1,5 +1,1 @@
-[Computational Research for Undergraduates](compreu)
-
-
-
-[compreu]: http://djyaron.github.io/compreu/
+[Computational Research for Undergraduates](http://djyaron.github.io/compreu/)
