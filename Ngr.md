@@ -21,8 +21,10 @@ A Pearson correlation between molecular energy and nitrogen position showed no c
 Current Data Calculated by ORCA:
 ![](https://github.com/matthewkovacs/compreu/blob/master/4x5sheet/LUMO_Energy_Map.png)
 
-Results of ORCA calculations are visible in the (sheet dimensions)_edge_results.txt file for calculated SCF, HOMO, & LUMO energies.  Scatter plots, such as the one displayed above, were generated per sheet for each of the three calculated energies.  The colorbar to the right describes the energy values relative to each other and was calculated by using the equation:  
+Results of ORCA calculations are visible in the (sheet dimensions)_edge_results.txt file for calculated SCF, HOMO, & LUMO energies.  Scatter plots, such as the one displayed above, were generated per sheet for each of the three calculated energies.  Each grey element on the plot represents a carbon atom, while the non-grey elements represent substituted nitrogen locations.  The calculated sheet was fully saturated, but hydrogen atom elements were ignored for the sake of clarity on these plots.  The colorbar to the right describes the energy values relative to each other and was calculated by using the equation:  
 
 (e-value * minimum e-value) / (maximum e-value * minimum e-value)
 
 where e-value is the difference between nitrogenated sheet energy minus all carbon sheet energy.  The axes represent the X & Z cartesian coordinates in angstroms for the atom positions on the sheet.
+
+The visualization through scatter plots allows for sheet energy trends to be visualized, if they exits.
