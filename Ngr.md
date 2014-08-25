@@ -18,7 +18,14 @@ Self-consistent field methods were also employed by Gaussian 09.  Gaussian repor
 A series of Ampac calculation were performed on a sixty atom graphene sheet where each carbon atom was individually substituted for a nitrogen.  A second series of energy calculations were run where the C-26 atom was substituted for a nitrogen and all other carbons were converted to nitrogens individually.  The results of the calculations are described below, along with an index map of the carbon positions along the graphene sheet.
 A Pearson correlation between molecular energy and nitrogen position showed no correlation.  
 
+
+
 Current Data Calculated by ORCA:
+
+Example 4x5 nitrogenated graphene sheet
+![](https://github.com/matthewkovacs/compreu/blob/master/single_N_4x5_graphene_sheet.png)
+
+Associated LUMO energy scatter plot
 ![](https://github.com/matthewkovacs/compreu/blob/master/4x5sheet/LUMO_Energy_Map.png)
 
 Results of ORCA calculations are visible in the (sheet dimensions)_edge_results.txt file for calculated SCF, HOMO, & LUMO energies.  Scatter plots, such as the one displayed above, were generated per sheet for each of the three calculated energies.  Each grey element on the plot represents a carbon atom, while the non-grey elements represent substituted nitrogen locations.  The calculated sheet was fully saturated, but hydrogen atom elements were ignored for the sake of clarity on these plots.  The colorbar to the right describes the energy values relative to each other and was calculated by using the equation:  
